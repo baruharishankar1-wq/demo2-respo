@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="US-ASCII" standalone="no"?>
+<!DOCTYPE WileyML3G [
+<!ENTITY % wileyml3g.ent SYSTEM "https://vendors.wiley.com/schemas/wileyml3g/wiley.ent">
+%wileyml3g.ent;
+]>
+<component xml:id="w9781040005644c53" version="2.0" xmlns:wiley="http://www.wiley.com/namespaces/wiley/wiley" xml:lang="en" type="bookChapter" xmlns="http://www.wiley.com/namespaces/wiley">
+<header>
+<publicationMeta level="product">
+<publisherInfo>
+<publisherName>Taylor &amp; Francis</publisherName>
+<publisherLoc>Apple Academic Press Inc.</publisherLoc>
+</publisherInfo>
+<isbn type="print-13">9781040005644</isbn>
+<titleGroup>
+<title type="main" sort="Biocontrol and Bioremediation">Biocontrol and Bioremediation</title>
+<title type="tocForm">Biocontrol and Bioremediation</title>
+</titleGroup>
+<copyright ownership="publisher">&copy; 2025 by Apple Academic Press, Inc.</copyright>
+<numberingGroup>
+<numbering number="589" type="edition">five hundred eighty nine</numbering>
+</numberingGroup>
+<creators>
+<creator xml:id="cr-0001" creatorRole="author">
+<personName>
+<givenNames>Ann Rose</givenNames>
+<familyName>Abraham</familyName>
+</personName>
+</creator>
+<creator xml:id="cr-0002" creatorRole="author">
+<personName>
+<givenNames>Leonardo Sepulveda</givenNames>
+<familyName>Torre</familyName>
+</personName>
+</creator>
+<creator xml:id="cr-0003" creatorRole="author">
+<personName>
+<givenNames>Tamara</givenNames>
+<familyName>Tatrishvili</familyName>
+</personName>
+</creator>
+<creator xml:id="cr-0004" creatorRole="author">
+<personName>
+<givenNames>A.K.</givenNames>
+<familyName>Haghi</familyName>
+</personName>
+</creator>
+</creators>
+</publicationMeta>
+<publicationMeta level="unit" position="540" type="chapter">
+<idGroup>
+<id type="unit" value="c53"/>
+<id type="file" value="c53"/>
+</idGroup>
+<countGroup>
+<count type="pageTotal" number="08"/>
+</countGroup>
+<eventGroup>
+<event type="xmlCreated" agent="SPi Global" date="2024-07-25"/></eventGroup>
+<numberingGroup>
+<numbering type="pageFirst">589</numbering>
+<numbering type="pageLast">596</numbering>
+</numberingGroup>
+</publicationMeta>
+<contentMeta>
+<titleGroup>
+<title type="main">Biocontrol and Bioremediation</title>
+</titleGroup>
+<creator xml:id="cr-0004" creatorRole="author">
+<personName>
+<givenNames>xueyong</givenNames>
+<familyName>zhou</familyName>
+</personName>
+</creator>
+<creator xml:id="cr-0005" creatorRole="author">
+<personName>
+<givenNames>Dongyou</givenNames>
+<familyName>liu</familyName>
+</personName>
+</creator>
+</contentMeta>
+</header>

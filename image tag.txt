@@ -1,0 +1,5 @@
+<figure xml:id="c15-fig-0001">
+<label <b>FIGURE 4.2</b></label>
+<mediaResource alt="image" href="urn:x-wiley:9780471193746:media:w9780471193746c4:c4f004"/>
+<caption></caption>
+</figure>

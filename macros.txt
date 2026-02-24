@@ -1,0 +1,23 @@
+ctrl X , 2
+copy numbers 
+ctrl x shft 9 (remembering)
+ctrl s (search)
+ex="c3-para-0
+enter
+ 
+ 
+alt fn home or alt + fn +left arrow (down screen)
+ctrl 2 (Mark set)
+ctrl e (select)
+alt w (copy)
+right Arrow
+alt fn home (cursor up and down)
+ctrl 2 (remembering)
+ctrl s (search)
+shift "
+left arrow
+ctrl y (paste)
+ctrl x shift 0 (macro destroy)
+crtl f4 (changing numbers)
+has context menu
+Ctrl X 0 (Remove Split Screen)
